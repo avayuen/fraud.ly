@@ -1,0 +1,16 @@
+Feature,Importance
+TotalReimbursement,0.4618156
+MaximumClaimDuration,0.12765825
+MaximumClaimsForOnePatient,0.06862046
+RepeatPatientRate,0.044428606
+PossibleDuplicateRate,0.041279048
+ReimbursementPerPatient,0.039875023
+ReimbursementStd,0.03368817
+MissingDeductibleRate,0.02900708
+MaximumReimbursement,0.026695123
+InpatientClaims,0.024817087
+AverageDiagnosisCount,0.024091579
+AverageChronicConditions,0.023663487
+UniquePatients,0.023526665
+UniqueOperatingPhysicians,0.016542679
+ReimbursementCV,0.014291199
