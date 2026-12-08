@@ -3,7 +3,7 @@
 
 Fraud.ly is a health insurance fraud detection project that leverages data analytics, machine learning, and anomaly detection to identify suspicious Medicare billing patterns and prioritize high-risk providers for further investigation.
 
-**Live Demo:** [Explore Fraud.ly](https://github.com/avayuen/fraud.ly)
+**Live Demo:** [Explore Fraud.ly](https://avayuen.github.io/fraud.ly/)
 
 ## AI-Powered Investigation Workflow
 
